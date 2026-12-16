@@ -396,17 +396,22 @@ button {
     font-weight: 800;
     font-size: 11px;
     cursor: pointer;
-    transition: transform .2s, box-shadow .2s, background .2s
+    transition: transform .2s, box-shadow .2s, background .2s;
 }
 
 .button:hover {
-    transform: translateY(-2px)
+    transform: translateY(-2px);
+
+    .S{
+        color: rgb(174, 83, 83);
+        transition: 0.3s;
+    }
 }
 
 .button-gold {
     background: linear-gradient(125deg, #d6b361, #b78a34);
     color: #14110a;
-    box-shadow: 0 7px 22px #b98e3c30
+    box-shadow: 0 7px 22px #b98e3c30;
 }
 
 .button-outline {
@@ -1268,7 +1273,18 @@ footer {
     display: flex;
     align-items: center;
     gap: 26px;
-    padding-bottom: 28px
+    padding-bottom: 28px;
+    transition: 3s;
+}
+
+.icon {
+    padding: 5px;
+}
+
+.icon:hover {
+    color: var(--accent-dark);
+    transform:scale(1.2);
+    transition:0.3s;
 }
 
 .footer-brand {
