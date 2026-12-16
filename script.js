@@ -10,12 +10,15 @@ const products = [
   { id: 1, name: 'سماعة Oraimo OR-20 (أسود)', category: 'audio', description: 'صوت نقي وبطارية تدوم معك.', price: 300, oldPrice: 500, image: 'assets/WhatsApp Image 2026-10-02 at 9.32.39 PM.jpeg', icon: '', tag: 'الأكثر مبيعًا' },
   { id: 2, name: 'سماعة Oraimo OR-20 (أبيض)', category: 'audio', description: 'صوت نقي وبطارية تدوم معك.', price: 300, oldPrice: 500, image: 'assets/WhatsApp Image 2026-10-02 at 9.32.39 PM (1).jpeg', icon: '', tag: '2 الأكثر مبيعًا' },
   { id: 3, name: 'سماعة Dadu DT-052', category: 'audio', description: 'الفخامة والأناقة في سماعة واحدة.', price: 700, oldPrice: 900, image: 'assets/e.png' },
-  { id: 4, name: 'لاب HP ElietBook754 G6', category: 'computer', description: 'مناسب للجميع مع أداء قوي وسعر خيالي.', price: 12000, icon: '💻', image: 'assets/HP ElietBook2.jpg', tag: 'شائع' },
-  // { id: 3, name: 'شاحن سريع Type-C', category: 'power', description: 'شحن سريع وآمن لأجهزتك.', price: 280, icon: '', tag: 'اختيار موثوق' },
+  { id: 4, name: 'لاب HP ElietBook754 G6', category: 'computer', description: 'مناسب للجميع مع أداء قوي وسعر خيالي.', price: 12000, image: 'assets/HP ElietBook2.jpg', tag: 'شائع' },
+  { id: 5, name: 'سماعة Oraimo OR-6 (مع شاشة) ', category: 'audio', description: 'شاشة ديجتال وصوت نقي وبطارية تدوم معك.', price: 200, oldPrice: 300, image: 'assets/OR6.png', tag: ' شائع' },
+  { id: 6, name: 'ساعة ULTRA3', category: 'phone', description: ' شياكة وأناقة مع 7 استراب بخامة تتحمل.', price: 400, oldPrice: 700,image: 'assets/ULTRA3.jpeg', tag: 'الأكثر مبيعًا' },
+  { id: 7, name: 'سماعة Pro1 العضم', category: 'audio', description: 'عمر أطول وصوت نقي وبطارية تدوم معك.', price: 250, oldPrice: 500, image: 'assets/pro1.jpg', tag: ' شائع' },
+  { id: 8, name: 'سماعة Pro2 الجلد', category: 'audio', description: 'عمر أطول وصوت نقي وبطارية تدوم معك.', price: 250, oldPrice: 500, image: 'assets/pro2.jpg', tag: ' شائع جدا' },
+  { id: 9, name: 'سماعة SOUNDCORE 3i', category: 'audio', description: 'شكل شفاف رائع مع شاشة مضيئة وحجم ممتاز.', price: 150, oldPrice: 270, image: 'assets/sound.png', tag: ' رائعة' },
   //   { id: 3, name: 'حافظة موبايل أنيقة', category: 'phone', description: 'حماية عملية بتصميم عصري.', price: 190, icon: '📱' },
   //   { id: 4, name: 'ماوس لاسلكي مريح', category: 'computer', description: 'تحكم سلس للاستخدام اليومي.', price: 320, oldPrice: 390, icon: '🖱️', tag: 'عرض خاص' },
   //   { id: 5, name: 'باور بانك 10000mAh', category: 'power', description: 'اشحن أجهزتك أينما كنت.', price: 690, icon: '🔋' },
-  //   { id: 6, name: 'كابل شحن متين', category: 'phone', description: 'طول مناسب وخامة تتحمل.', price: 125, icon: '〰️' },
   //   { id: 8, name: 'سماعة رأس سلكية', category: 'audio', description: 'راحة وصوت واضح طوال اليوم.', price: 230, icon: '🎵' }
 ];
 const money = value => `${new Intl.NumberFormat('ar-EG').format(value)} ج.م`;
